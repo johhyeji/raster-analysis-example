@@ -1,0 +1,101 @@
+# every [city] should have (either or both s3 and local paths)
+# a set of global (dsm(1), dem(1), shade(3), utci(3))
+# a set of local (dsm(1), dem(1), shade(3), utci(3))
+# a set of masks (pedestrian(1), land_use(1)) # ⚠️ optional
+# a set of 20m local (dsm(1), dem(1), shade(3), utci(3))
+# a set of 20m global (dsm(1), dem(1), shade(3), utci(3))
+# a set of 20m masks (pedestrian(1), land_use(1)) # ⚠️ optional
+
+# land_use_mask is a binary raster (0,1). needs to be preprocessed
+
+# ❗️ the paths shown here are dummy paths for examples. ❗️
+
+Monterrey1:
+  global_dsm: null # add an AWS S3 public file path
+  local_dsm: null
+  global_dem: null
+  local_dem: null
+
+  shade_local_paths:
+    - /data/Monterrey1/local/Shadow_2023_172_1200D.tif
+    - /data/Monterrey1/local/Shadow_2023_172_1500D.tif
+    - /data/Monterrey1/local/Shadow_2023_172_1800D.tif
+  shade_global_paths:
+    - /data/Monterrey1/global/Shadow_2023_172_1200D.tif
+    - /data/Monterrey1/global/Shadow_2023_172_1500D.tif
+    - /data/Monterrey1/global/Shadow_2023_172_1800D.tif
+
+  utci_local_paths:
+    - /data/Monterrey1/local/UTCI_2023_172_1200.tif
+    - /data/Monterrey1/local/UTCI_2023_172_1500.tif
+    - /data/Monterrey1/local/UTCI_2023_172_1800.tif
+  utci_global_paths:
+    - /data/Monterrey1/global/UTCI_2023_172_1200.tif
+    - /data/Monterrey1/global/UTCI_2023_172_1500.tif
+    - /data/Monterrey1/global/UTCI_2023_172_1800.tif
+
+  mask_paths:
+    pedestrian_mask: null
+    pedestrian_mask_path: /data/Monterrey1/masks/pedestrian_areas.tif
+    land_use_mask: null
+    land_use_mask_path: /data/Monterrey1/masks/lulc_binary.tif
+
+RiodeJaneiro:
+  global_dsm: null
+  local_dsm: null
+  global_dem: null
+  local_dem: null
+
+  shade_local_paths:
+    - /data/RiodeJaneiro/local/Shadow_2022_365_1200D.tif
+    - /data/RiodeJaneiro/local/Shadow_2022_365_1500D.tif
+    - /data/RiodeJaneiro/local/Shadow_2022_365_1800D.tif
+  shade_global_paths:
+    - /data/RiodeJaneiro/global/Shadow_2022_365_1200D.tif
+    - /data/RiodeJaneiro/global/Shadow_2022_365_1500D.tif
+    - /data/RiodeJaneiro/global/Shadow_2022_365_1800D.tif
+
+  utci_local_paths:
+    - /data/RiodeJaneiro/local/UTCI_2022_365_1200.tif
+    - /data/RiodeJaneiro/local/UTCI_2022_365_1500.tif
+    - /data/RiodeJaneiro/local/UTCI_2022_365_1800.tif
+  utci_global_paths:
+    - /data/RiodeJaneiro/global/UTCI_2022_365_1200.tif
+    - /data/RiodeJaneiro/global/UTCI_2022_365_1500.tif
+    - /data/RiodeJaneiro/global/UTCI_2022_365_1800.tif
+
+  mask_paths:
+    pedestrian_mask: null
+    pedestrian_mask_path: /data/RiodeJaneiro/masks/pedestrian_areas.tif
+    land_use_mask: null
+    land_use_mask_path: /data/RiodeJaneiro/masks/lulc_binary.tif
+
+Amsterdam:
+  global_dsm: null
+  local_dsm: null
+  global_dem: null
+  local_dem: null
+
+  shade_local_paths:
+    - /data/Amsterdam/local/Shadow_2023_189_1200D.tif
+    - /data/Amsterdam/local/Shadow_2023_189_1500D.tif
+    - /data/Amsterdam/local/Shadow_2023_189_1800D.tif
+  shade_global_paths:
+    - /data/Amsterdam/global/Shadow_2023_189_1200D.tif
+    - /data/Amsterdam/global/Shadow_2023_189_1500D.tif
+    - /data/Amsterdam/global/Shadow_2023_189_1800D.tif
+
+  utci_local_paths:
+    - /data/Amsterdam/local/UTCI_2023_189_1200.tif
+    - /data/Amsterdam/local/UTCI_2023_189_1500.tif
+    - /data/Amsterdam/local/UTCI_2023_189_1800.tif
+  utci_global_paths:
+    - /data/Amsterdam/global/UTCI_2023_189_1200.tif
+    - /data/Amsterdam/global/UTCI_2023_189_1500.tif
+    - /data/Amsterdam/global/UTCI_2023_189_1800.tif
+
+  mask_paths:
+    pedestrian_mask: null
+    pedestrian_mask_path: null
+    land_use_mask: null
+    land_use_mask_path: /data/Amsterdam/masks/lulc_binary.tif
